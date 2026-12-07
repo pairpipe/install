@@ -7,8 +7,8 @@
       "name": "pairpipe",
       "source": {
         "source": "archive",
-        "url": "https://github.com/pairpipe/plugin/releases/download/v0.4.5/pairpipe-plugin-v0.4.5.zip",
-        "sha256": "d217b7045af01641da1c92ebc0903512c751a67bbb470286c881d3a7b48d5597"
+        "url": "https://github.com/pairpipe/plugin/releases/download/v0.4.6/pairpipe-plugin-v0.4.6.zip",
+        "sha256": "02edb8876599eb696d0e4bdfba9f88524db509729281f63d28631bcc7eaf4e74"
       },
       "description": "Import your vault in one click. Your agents and your partner's read it, add to it and message each other, live."
     }
